@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portlume 开源许可与使用说明：GNU GPL-3.0-or-later、第三方组件许可证及责任边界。">
+  <title>Portlume · 开源许可与条款 / License &amp; Terms</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body class="portlume">
+  <main class="shell">
+    <header>
+      <div class="brand">
+        <div class="mark" aria-hidden="true">P</div>
+        <div><strong>Portlume</strong><span>SHIJIU STUDIO</span></div>
+      </div>
+      <h1>开源许可与使用条款</h1>
+      <p class="meta">生效日期：2026 年 12 月 8 日 · <a href="#english">English</a></p>
+    </header>
+
+    <section class="card">
+      <h2>1. 开源许可证</h2>
+      <p>Portlume 的原创项目源代码按 <strong>GNU General Public License 第 3 版或任何后续版本（<code>GPL-3.0-or-later</code>）</strong> 开源，完整许可证正文及声明随源码仓库及应用包内「关于与支持 → 开源许可」提供。Portlume 品牌名称、Logo 与标识资产并不因源代码开源许可而自动授予商标使用权。</p>
+
+      <h2>2. 第三方组件归属</h2>
+      <ul>
+        <li><strong>SwiftTerm 1.19.0</strong>：MIT License，用于 AppKit 终端渲染与本机 PTY 进程桥接。</li>
+        <li><strong>libssh2 1.11.1</strong>：BSD-3-Clause，静态链接于独立 SFTP Helper。</li>
+        <li><strong>OpenSSL 3.5.9 LTS</strong>：Apache License 2.0，用作 libssh2 静态密码学后端。</li>
+        <li><strong>系统 OpenSSH</strong>（<code>/usr/bin/ssh</code> 等）：由 macOS 系统提供并独立调用，Portlume 不另行打包分发。</li>
+      </ul>
+
+      <h2>3. 使用责任与数据备份边界</h2>
+      <p>Portlume 面向运维与开发场景设计了指纹变化阻断、SFTP 拒绝静默覆盖、逐次确认写回与快捷命令不附回车等多重安全保护，但你仍需独立承担所管理服务器操作、命令确认与重要业务数据异地备份的最终责任。在适用法律允许的最大范围内，软件按「现状（AS IS）」提供。</p>
+    </section>
+
+    <div class="divider" id="english"></div>
+    <section lang="en">
+      <h1>Portlume License &amp; Terms</h1>
+      <div class="card">
+        <h2>1. Open-source license</h2>
+        <p>Original Portlume source code is licensed under the <strong>GNU General Public License, version 3 or any later version (<code>GPL-3.0-or-later</code>)</strong>, with full license texts bundled inside the app (About → Open Source Licenses) and in the <a href="https://github.com/lglglglglg/portlume">source repository</a>. Trademarks and brand assets of Portlume / SHIJIU STUDIO are not licensed for unrelated brand use.</p>
+        <h2>2. Third-party attributions</h2>
+        <p>SwiftTerm 1.19.0 (MIT), libssh2 1.11.1 (BSD-3-Clause), and OpenSSL 3.5.9 LTS (Apache-2.0) retain their respective licenses; system OpenSSH binaries provided by macOS are invoked as external tools without redistribution.</p>
+        <h2>3. Operational responsibility</h2>
+        <p>Portlume enforces explicit confirmations and strict host-key validation, and is provided "as is" under the terms of the GNU GPLv3 without waiving non-excludable legal protections. Always maintain independent backups and review remote commands before execution.</p>
+      </div>
+    </section>
+
+    <nav><a href="../">支持首页 / Support</a><a href="../privacy/">隐私政策 / Privacy Policy</a><a href="https://github.com/lglglglglg/portlume">GitHub 仓库 / Repository</a></nav>
+    <footer>© 2026 SHIJIU STUDIO (Hanshijiu Studio) · Portlume</footer>
+  </main>
+</body>
+</html>

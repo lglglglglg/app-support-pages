@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portlume 官方支持页面：macOS 原生本机终端与 SSH 服务器工作台、主机指纹验证、SFTP 与无凭据备份迁移帮助。">
+  <title>Portlume · 帮助与支持 / Support</title>
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="portlume">
+  <main class="shell">
+    <header>
+      <div class="brand">
+        <div class="mark" aria-hidden="true">P</div>
+        <div><strong>Portlume</strong><span>SHIJIU STUDIO</span></div>
+      </div>
+      <h1>帮助与支持 / Support</h1>
+      <p class="lede">Portlume 是一款面向 macOS 的原生本机终端与 SSH 服务器工作台：本地优先、无账号、无遥测，聚焦可靠会话、严格主机指纹与安全 SFTP 操作。</p>
+      <a class="primary-link" href="mailto:shijiuhan19@gmail.com?subject=Portlume%20%E6%94%AF%E6%8C%81%E4%B8%8E%E5%8F%8D%E9%A6%88">邮件联系支持 / Email support</a>
+      <p class="meta">shijiuhan19@gmail.com · <a href="https://github.com/lglglglglg/portlume">GitHub 开源仓库</a> · 中文 / English</p>
+    </header>
+
+    <section class="card">
+      <h2>常见问题（中文）</h2>
+      <h3>服务器档案和密码保存在哪里？</h3>
+      <p>主机名称、地址、端口、账号、认证方式、分组、色标与目录书签保存在你 Mac 本机的应用支持目录（0700 目录、0600 文件）。只有在你主动勾选「记住密码」时，密码才会写入不跨云同步的本机登录钥匙串，数据库仅留存不可逆的 UUID 引用。</p>
+      <h3>为什么首次连接或重装服务器后会要求确认指纹？</h3>
+      <p>Portlume 支持 ED25519 与 ECDSA P-256 服务器主机密钥，按主机 UUID 独立校验。首次连接会展示完整指纹供核对；若后续遇到密钥变更，应用会默认阻断连接并对比新旧指纹，防止静默接受中间人替换。</p>
+      <h3>如何使用私钥或 SSH Agent 登录？</h3>
+      <p>私钥登录每次连接通过系统文件选择器临时授权读取（需 600 或 400 权限），应用不复制或上传私钥，加密私钥口令仅保留在当次内存与匿名管道中。标准直发版支持显式选择本地 SSH Agent（禁用 Agent 转发）；App Sandbox 测试构建会明确拒绝 Agent 认证。</p>
+      <h3>如何在两台 Mac 之间迁移服务器列表？</h3>
+      <p>可在服务器库顶栏「导入 / 备份 → 导出无凭据备份…」导出备份 JSON（以 0600 权限保存）。备份包含主机结构、分组与空分组、环境色标、单跳跳板关系、SFTP 目录书签及可选快捷命令模板，绝不包含密码、私钥、口令、钥匙串引用或主机指纹（known_hosts）。导入新 Mac 时会分配全新主机 UUID，首次连接需重新核对指纹。</p>
+      <h3>反馈问题时请提供什么？</h3>
+      <p>请在 Portlume 中点击菜单「帮助 → 反馈问题与复制脱敏信息…」或按 <code>⌘K</code> 搜索反馈，一键复制脱敏后的版本、系统与外观信息后提交至 <a href="https://github.com/lglglglglg/portlume/issues/new">GitHub Issues</a> 或发送至 <a href="mailto:shijiuhan19@gmail.com?subject=Portlume%20%E6%94%AF%E6%8C%81">shijiuhan19@gmail.com</a>。请勿发送服务器 IP/域名、账号、密码、私钥、known_hosts 或终端正文。</p>
+    </section>
+
+    <section class="card">
+      <h2>交流与反馈</h2>
+      <p>缺陷追踪推荐优先使用 <a href="https://github.com/lglglglglg/portlume/issues">GitHub Issues</a>，邮件是直接支持渠道。中文用户也可选择以下社区渠道交流：</p>
+      <ul>
+        <li><a href="https://github.com/lglglglglg/portlume">GitHub 源码与发布说明（GPL-3.0-or-later）</a></li>
+        <li><a href="https://qm.qq.com/q/gRoIhB6v4I">韩19-软件交流 QQ 群：1063952497</a>（请勿在群内发送任何服务器凭据或私钥）</li>
+      </ul>
+    </section>
+
+    <section class="card" lang="en">
+      <h2>English Support</h2>
+      <p>Portlume is a native, local-first macOS local terminal and Linux SSH workbench built with Swift, SwiftUI, and AppKit, licensed under GNU GPL v3 or later (<code>GPL-3.0-or-later</code>).</p>
+      <ul>
+        <li><strong>Strict host trust:</strong> Every server profile keeps its own ED25519 or ECDSA P-256 fingerprint pin per UUID. Key changes block connections for review rather than failing open.</li>
+        <li><strong>Credential boundaries:</strong> Optional saved passwords live only in your local macOS login Keychain; private keys are selected per session without copying; SSH Agent is strictly opt-in in standard non-sandbox builds with <code>ForwardAgent=no</code>.</li>
+        <li><strong>Credential-free backups:</strong> Export and import server topologies, groups, color tags, single-hop jump references, directory bookmarks, and optional quick commands without ever exporting passwords, keys, Keychain UUIDs, or <code>known_hosts</code> pins.</li>
+      </ul>
+      <p>For bug reports or questions, open an issue on <a href="https://github.com/lglglglglg/portlume/issues/new">GitHub Issues</a> or email <a href="mailto:shijiuhan19@gmail.com?subject=Portlume%20Support">shijiuhan19@gmail.com</a> with your macOS and Portlume build details (available via Help → Feedback). Never attach hostnames, IPs, credentials, keys, or terminal transcripts.</p>
+    </section>
+
+    <nav aria-label="Legal">
+      <a href="privacy/">隐私政策 / Privacy Policy</a>
+      <a href="terms/">许可与条款 / License &amp; Terms</a>
+      <a href="https://github.com/lglglglglg/portlume">GitHub 仓库 / Repository</a>
+      <a href="../">所有 App / All apps</a>
+    </nav>
+
+    <footer>© 2026 SHIJIU STUDIO (Hanshijiu Studio) · Portlume</footer>
+  </main>
+</body>
+</html>

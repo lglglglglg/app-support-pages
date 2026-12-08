@@ -106,6 +106,8 @@ footer { margin-top: 42px; padding-top: 22px; border-top: 1px solid var(--line);
 .ourfam .primary-link { background: linear-gradient(135deg, #f36b46, #eb975c); }
 .mellowmark .mark { background: linear-gradient(135deg, #3a7773, #72a18c); }
 .mellowmark .primary-link { background: linear-gradient(135deg, #3a7773, #72a18c); }
+.portlume .mark { background: linear-gradient(135deg, #2563eb, #0891b2); }
+.portlume .primary-link { background: linear-gradient(135deg, #2563eb, #0891b2); }
 
 @media (prefers-color-scheme: light) {
   :root {

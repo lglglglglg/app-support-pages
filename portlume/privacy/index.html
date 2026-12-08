@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portlume 隐私政策：零遥测、本机配置与钥匙串隔离、无凭据备份与显式网络连接边界。">
+  <title>Portlume · 隐私政策 / Privacy Policy</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body class="portlume">
+  <main class="shell">
+    <header>
+      <div class="brand">
+        <div class="mark" aria-hidden="true">P</div>
+        <div><strong>Portlume</strong><span>SHIJIU STUDIO</span></div>
+      </div>
+      <h1>隐私政策</h1>
+      <p class="meta">生效日期：2026 年 12 月 8 日 · <a href="#english">English</a></p>
+      <p class="lede">Portlume 由 SHIJIU STUDIO（韩十久工作室）开源开发。所有服务器档案、主机指纹与连接行为均只在你的 Mac 本机可控范围内运行，不向开发者上传任何个人或业务数据。</p>
+    </header>
+
+    <section class="card">
+      <h2>1. 我们不收集任何个人或服务器数据</h2>
+      <p>Portlume 不需要注册账号，不包含广告、行为统计、崩溃自动上报 SDK、云端同步服务器或静默检查更新请求。应用不会将你的主机列表、IP、用户名、命令历史、文件内容或监控指标发送到开发者或任何第三方分析服务器。</p>
+
+      <h2>2. 仅保存在本机的数据</h2>
+      <ul>
+        <li><strong>非敏感配置与书签：</strong>服务器显示名、地址、端口、用户名、认证方式、分组、环境色标、单跳跳板引用、用户明确收藏的 SFTP 目录书签、用户主动创建的快捷命令模板及终端配色/字体显示偏好保存在你 Mac 的私有应用支持目录中（0700 目录、0600 文件）。</li>
+        <li><strong>可选钥匙串密码：</strong>仅当你明确勾选「记住密码」时，服务器密码写入不开启云同步的本机登录钥匙串，数据库仅留存不透明的 Keychain UUID 引用；删除主机或忘记密码时会同步清理对应条目。</li>
+        <li><strong>主机公钥指纹：</strong>经过你明确核对确认的 ED25519 或 ECDSA P-256 指纹按主机 UUID 单独存放在本机 <code>Security/Hosts/</code> 目录中，用于阻断未经确认的密钥变动。</li>
+      </ul>
+
+      <h2>3. 绝不持久化或外发的内容</h2>
+      <p>Portlume 不复制或保存你的私钥原文，不保存加密私钥口令，不记录终端输入输出历史，不持久化远程文本正文（编辑器草稿仅保留在 256 KiB 以内的窗口内存中，关闭标签或窗口即清除），也不持久化系统查找/替换词、进程/Docker/网络即时快照或访问过的目录历史。</p>
+
+      <h2>4. 网络访问与外部链接边界</h2>
+      <p>除你主动点击启动 SSH 终端、SFTP 文件操作、监控/只读列表、本地端口转发、跳板机连接，或主动打开支持网站、GitHub、邮箱链接外，Portlume 自身不会主动发起网络请求。本支持页面托管在 GitHub Pages，访问网页时 GitHub 可能按其公开隐私政策处理网页访问日志。</p>
+
+      <h2>5. 无凭据备份与本地清理</h2>
+      <p>「导出无凭据备份…」仅导出结构、分组、色标、单跳引用、匹配作用域的书签与可选模板，并以 0600 权限写出，绝不包含密码、私钥正文、口令、钥匙串引用与 <code>known_hosts</code> 指纹。你随时可以在应用内删除主机/书签/命令，或在本机应用支持目录与 macOS「钥匙串访问」中清除全部本地资料。</p>
+
+      <h2>6. 联系方式</h2>
+      <p>如对本隐私政策有任何疑问，请通过 <a href="mailto:shijiuhan19@gmail.com?subject=Portlume%20%E9%9A%90%E7%A7%81">shijiuhan19@gmail.com</a> 或 <a href="https://github.com/lglglglglg/portlume/issues">GitHub Issues</a> 与我们联系；反馈时请勿附带私密凭据、密钥或生产环境主机正文。</p>
+    </section>
+
+    <div class="divider" id="english"></div>
+    <section lang="en">
+      <h1>Portlume Privacy Policy</h1>
+      <p class="meta">Effective date: December 8, 2026</p>
+      <div class="card">
+        <h2>1. No accounts, telemetry, or cloud collection</h2>
+        <p>Portlume is a local-first macOS application developed by SHIJIU STUDIO. It requires no user account and includes zero advertising, tracking, analytics SDKs, automatic crash uploaders, or developer-hosted cloud sync. We never collect, upload, or sell your host inventory, credentials, commands, or files.</p>
+
+        <h2>2. Data stored strictly on your Mac</h2>
+        <ul>
+          <li><strong>Configuration &amp; bookmarks:</strong> Host aliases, endpoints, usernames, authentication modes, groups, environment tag colors, single-hop jump references, explicitly saved directory bookmarks, user-created quick command templates, and terminal appearance preferences are stored privately on disk in your Mac's application support directory (0700 directories, 0600 files).</li>
+          <li><strong>Optional Keychain passwords:</strong> Only when you explicitly choose to remember a password is it written to your local non-synchronizing macOS login Keychain, referenced by an opaque UUID. Deleting the host removes the Keychain reference.</li>
+          <li><strong>Host public key fingerprints:</strong> Approved ED25519 or ECDSA P-256 host keys are stored per host UUID locally under <code>Security/Hosts/</code> to detect and block unexpected key changes.</li>
+        </ul>
+
+        <h2>3. Data never persisted</h2>
+        <p>Portlume never copies or persists raw private key files, private key passphrases, terminal scrollback/command history, remote file contents (in-memory editor drafts are capped at 256 KiB and discarded when closed), inspection snapshots, or visited-directory history.</p>
+
+        <h2>4. Explicit networking &amp; credential-free backups</h2>
+        <p>Network connections occur only when you explicitly connect to a server, transfer files, monitor metrics, start local port forwarding, or open support/repository links. Credential-free backups (written with 0600 permissions) strictly omit passwords, keys, passphrases, Keychain UUIDs, and <code>known_hosts</code> pins.</p>
+
+        <h2>5. Contact</h2>
+        <p>For privacy inquiries, email <a href="mailto:shijiuhan19@gmail.com?subject=Portlume%20Privacy">shijiuhan19@gmail.com</a> or visit <a href="https://github.com/lglglglglg/portlume/issues">GitHub Issues</a> without sending credentials or confidential host records.</p>
+      </div>
+    </section>
+
+    <nav><a href="../">帮助与支持 / Support</a><a href="../terms/">许可与条款 / License &amp; Terms</a><a href="../../">所有 App / All apps</a></nav>
+    <footer>© 2026 SHIJIU STUDIO (Hanshijiu Studio) · Portlume</footer>
+  </main>
+</body>
+</html>

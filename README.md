@@ -66,6 +66,12 @@ internal development documents remain private.
 - Privacy Policy: <https://lglglglglg.github.io/app-support-pages/mellowmark/privacy/>
 - Terms of Use: <https://lglglglglg.github.io/app-support-pages/mellowmark/terms/>
 
+### Portlume
+
+- Support: <https://lglglglglg.github.io/app-support-pages/portlume/>
+- Privacy Policy: <https://lglglglglg.github.io/app-support-pages/portlume/privacy/>
+- License & Terms: <https://lglglglglg.github.io/app-support-pages/portlume/terms/>
+
 ## Directory convention
 
 Each app has its own lower-case directory containing its support homepage and
