@@ -72,6 +72,12 @@ internal development documents remain private.
 - Privacy Policy: <https://lglglglglg.github.io/app-support-pages/portlume/privacy/>
 - License & Terms: <https://lglglglglg.github.io/app-support-pages/portlume/terms/>
 
+### PureNote
+
+- Support: <https://lglglglglg.github.io/app-support-pages/purenote/>
+- Privacy Policy: <https://lglglglglg.github.io/app-support-pages/purenote/privacy/>
+- Terms of Use: <https://lglglglglg.github.io/app-support-pages/purenote/terms/>
+
 ## Directory convention
 
 Each app has its own lower-case directory containing its support homepage and

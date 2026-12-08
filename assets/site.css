@@ -108,6 +108,8 @@ footer { margin-top: 42px; padding-top: 22px; border-top: 1px solid var(--line);
 .mellowmark .primary-link { background: linear-gradient(135deg, #3a7773, #72a18c); }
 .portlume .mark { background: linear-gradient(135deg, #2563eb, #0891b2); }
 .portlume .primary-link { background: linear-gradient(135deg, #2563eb, #0891b2); }
+.purenote .mark { background: linear-gradient(135deg, #1f6f5b, #3c9477); }
+.purenote .primary-link { background: linear-gradient(135deg, #1f6f5b, #3c9477); }
 
 @media (prefers-color-scheme: light) {
   :root {

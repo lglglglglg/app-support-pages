@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PureNote 隐私与数据说明：无账号、零追踪、纯本地 Markdown Vault 存储、可选 macOS Git 同步边界与数据清理方式。">
+  <title>PureNote · 隐私与数据说明 / Privacy Policy</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body class="purenote">
+  <main class="shell">
+    <header>
+      <div class="brand">
+        <div class="mark" aria-hidden="true">P</div>
+        <div><strong>PureNote</strong><span>SHIJIU STUDIO</span></div>
+      </div>
+      <h1>隐私与数据说明</h1>
+      <p class="meta">生效日期：2026 年 12 月 8 日 · <a href="#english">English</a></p>
+      <p class="lede">PureNote 由 SHIJIU STUDIO（韩十久工作室）开发。PureNote 不要求账号，不含广告或行为追踪，你的笔记始终作为本地 Markdown 文件保留在你自己的设备与文件夹中。</p>
+    </header>
+
+    <section class="card">
+      <h2>1. 我们不收集的个人数据</h2>
+      <p>PureNote 不提供也不会强制要求 PureNote 账号登录，不接入任何第三方广告 SDK、行为统计分析、静默遥测、崩溃自动上传或开发者自建云同步服务器。我们不会收集、上传、出售或向第三方共享你的笔记正文、标签结构、附件内容或个人身份信息。</p>
+
+      <h2>2. 仅保存在本机设备上的数据</h2>
+      <ul>
+        <li><strong>你的资料库（Vault）内容：</strong>标准 Markdown 文本文件（<code>.md</code>）、图片及文档附件（<code>Vault/Attachments/</code>）、废纸篓（<code>Vault/.purenote-trash/</code>），以及仅用于加快冷启动读取、不包含私人账户凭据的本地可重建索引缓存（<code>Vault/.purenote/notes-index-v1.plist</code>）。</li>
+        <li><strong>Vault 外部的安全备份与草稿：</strong>位于本机系统应用支持目录中的未保存草稿恢复文件（<code>PureNoteDraftRecovery-*</code>）、备份快照（<code>PureNoteBackups/</code>）及还原覆盖前自动保存的安全副本（<code>PureNoteRestores/</code>）。</li>
+        <li><strong>本机界面偏好：</strong>主题外观、编辑器字号、界面语言、日期/时区显示格式、排序方式、展开/窗口状态、日记模板路径与最近打开路径等轻量偏好设置保存在系统本地 <code>UserDefaults</code> 中，不会上传。</li>
+      </ul>
+
+      <h2>3. 文件访问权限与系统交互边界</h2>
+      <p>在 macOS 与 iOS / iPadOS 上，PureNote 严格运行在系统权限边界内，仅访问应用自有文档目录及你主动创建、打开、拖入或通过系统文件/目录选择器授权的 Vault 与附件文件。导入图片或附件时，文件会被复制到本地 <code>Vault/Attachments/</code> 目录中随笔记保存。</p>
+
+      <h2>4. 可选 Git 同步与外部链接边界</h2>
+      <ul>
+        <li><strong>未启用 Git 时零内容外发：</strong>如果你没有在 macOS 版配置远端 Git 仓库，PureNote 不会把任何 Vault 内容、笔记正文或索引发送到任何远程服务器。</li>
+        <li><strong>启用 Git 镜像后的边界：</strong>仅当你在 macOS「设置 → Git」填写远端地址并主动触发同步（或快捷键 <code>⌘⇧G</code>）时，PureNote 会在 Vault 外部的 <code>PureNoteGitMirror/</code> 目录调用系统 <code>git</code> 工具，向你指定的托管商仓库拉取或推送（自动排除 <code>.purenote/</code> 与 <code>.purenote-trash/</code>）。所有身份验证均交由系统 Git 凭据助手或 SSH Agent / 本机 SSH 密钥处理，PureNote 本身不收集、读取或保存你的 Git 密码、访问令牌或 SSH 私钥。</li>
+        <li><strong>外部网页与沟通入口：</strong>你在「关于」页面主动点击支持页、隐私政策、GitHub 仓库/Issues、发送邮件或加入 QQ 群入口时，请求才会由系统浏览器、邮件客户端或 QQ 打开。访问 GitHub Pages、GitHub 或 QQ 等外部平台时，适用相应第三方的隐私条款。</li>
+      </ul>
+
+      <h2>5. 诊断信息、数据清理与卸载</h2>
+      <p>点击「复制诊断信息」时，PureNote 仅在你触发后将版本、系统版本、主题、字号与当前 Vault 路径复制到本机剪贴板，摘要明确不包含笔记正文、Git 密码、Token 或 SSH 私钥。你可以随时在应用内清理废纸篓、删除备份或直接在 Finder /「文件」App 中管理与备份你的 <code>.md</code> 笔记；即使卸载 PureNote，原 Vault 中的 Markdown 文件仍可用任意纯文本工具正常打开。</p>
+
+      <h2>6. 政策更新与联系方式</h2>
+      <p>若未来版本引入新的联网能力或数据处理方式，我们会在发布前同步更新本页面、应用内「隐私与数据说明」与 App Store 隐私信息。隐私问题请联系：<a href="mailto:shijiuhan19@gmail.com?subject=PureNote%20%E9%9A%90%E7%A7%81">shijiuhan19@gmail.com</a>。</p>
+    </section>
+
+    <div class="divider" id="english"></div>
+    <section lang="en">
+      <h1>PureNote Privacy Policy</h1>
+      <p class="meta">Effective date: December 8, 2026</p>
+      <div class="card">
+        <h2>1. Data we do not collect</h2>
+        <p>PureNote does not require an account and contains no advertising SDKs, analytics trackers, crash telemetry uploaders, or developer-operated cloud servers. We never collect, upload, sell, or share your notes, attachments, or personal data.</p>
+
+        <h2>2. Data stored strictly on your device</h2>
+        <ul>
+          <li><strong>Vault files:</strong> Plain UTF-8 <code>.md</code> files, attachments inside <code>Vault/Attachments/</code>, soft-deleted items in <code>Vault/.purenote-trash/</code>, and a rebuildable warm index cache at <code>Vault/.purenote/notes-index-v1.plist</code>.</li>
+          <li><strong>External recovery &amp; backups:</strong> Unsaved draft recovery data (<code>PureNoteDraftRecovery-*</code>), backup snapshots (<code>PureNoteBackups/</code>), and pre-restore safety copies (<code>PureNoteRestores/</code>) stored locally outside your Vault in the system app container.</li>
+          <li><strong>Preferences:</strong> Appearance theme, editor font size, display language, date/time formatting, sorting, workspace layout, and daily note template preferences stored locally in <code>UserDefaults</code>.</li>
+        </ul>
+
+        <h2>3. File access and system permissions</h2>
+        <p>PureNote accesses only its local documents container and the Vault folders or attachments that you explicitly open, create, drop, or select through system pickers.</p>
+
+        <h2>4. Optional macOS Git sync &amp; external links</h2>
+        <p>When Git sync is not configured, PureNote sends zero Vault data to any remote server. If you choose to configure a Git remote on macOS and initiate sync, PureNote runs your system <code>git</code> tool inside <code>PureNoteGitMirror/</code> (ignoring <code>.purenote/</code> and <code>.purenote-trash/</code>) and delegates authentication to your macOS Git credential helper or SSH configuration—PureNote never collects or stores your Git passwords, tokens, or SSH private keys. External support, GitHub, email, and community links open only when explicitly selected by you.</p>
+
+        <h2>5. Deletion, diagnostics, and contact</h2>
+        <p>Using "Copy Diagnostic Info" places only your app version, OS version, theme, font size, and Vault path onto your local clipboard, excluding note contents and credentials. Even if you uninstall PureNote, your plain Markdown Vault files remain intact and readable in any text editor. For privacy inquiries, email <a href="mailto:shijiuhan19@gmail.com?subject=PureNote%20Privacy">shijiuhan19@gmail.com</a>.</p>
+      </div>
+    </section>
+
+    <nav><a href="../">帮助与支持 / Support</a><a href="../terms/">使用条款 / Terms of Use</a><a href="../../">所有 App / All apps</a></nav>
+    <footer>© 2026 SHIJIU STUDIO (Hanshijiu Studio) · PureNote</footer>
+  </main>
+</body>
+</html>
