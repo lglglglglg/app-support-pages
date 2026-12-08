@@ -60,6 +60,12 @@ internal development documents remain private.
 - Support: <https://lglglglglglg.github.io/app-support-pages/cike-music/>
 - Privacy Policy: <https://lglglglglg.github.io/app-support-pages/cike-music/privacy/>
 
+### MellowMark
+
+- Support: <https://lglglglglg.github.io/app-support-pages/mellowmark/>
+- Privacy Policy: <https://lglglglglg.github.io/app-support-pages/mellowmark/privacy/>
+- Terms of Use: <https://lglglglglg.github.io/app-support-pages/mellowmark/terms/>
+
 ## Directory convention
 
 Each app has its own lower-case directory containing its support homepage and
