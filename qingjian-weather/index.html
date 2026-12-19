@@ -27,7 +27,8 @@
       <h3>搜索城市需要定位或地图额度吗？</h3>
       <p>城市搜索使用随 App 打包的 GeoNames 离线城市资料，不发送搜索词。选择固定城市无需授予定位权限。离线目录不包含每条街道或村镇。</p>
       <h3>“当前位置”如何工作？</h3>
-      <p>只有你主动选择或刷新当前位置时，晴简才请求位置。可在 iOS“设置”中关闭权限，随后继续选择固定城市。</p>
+      <p>首次打开且还没选过城市时，晴简会请求“使用 App 期间”的定位权限。你可以拒绝定位，点击“选择城市”查看固定城市的天气。晴简不请求后台定位。</p>
+      <p>使用“当前位置”时，每次回到前台都会检查一次位置。如果没有可用缓存、距离上次成功查询天气的位置至少 5 公里，或天气已满 15 分钟，晴简会重新查询天气。其他情况下会显示最近的天气和更新时间。手动刷新不受这些限制。</p>
       <h3>小组件为何没有更新？</h3>
       <p>先打开晴简，选择城市并刷新天气。小组件读取设备上最多保留 6 小时的天气缓存；到期后需重新获取天气。iOS 决定小组件的实际刷新时间。</p>
     </section>
@@ -44,7 +45,11 @@
 
     <section class="card" lang="en">
       <h2>English support</h2>
-      <p>Qingjian Weather uses Apple WeatherKit for weather forecasts. City search runs on the device using a bundled GeoNames city list. Location access is optional and requested only when you choose or refresh Current Location. Widgets show locally cached weather and refresh on the schedule set by iOS.</p>
+      <p>Qingjian Weather uses Apple WeatherKit for weather forecasts. City search runs on the device using a bundled GeoNames city list. Widgets show locally cached weather and refresh on the schedule set by iOS.</p>
+      <h3>How does Current Location work?</h3>
+      <p>On first launch, if you haven’t chosen a city, Qingjian requests location access while you use the app. You can decline and tap Choose City to use a fixed city without location access. Qingjian does not request background location access.</p>
+      <p>With Current Location selected, Qingjian checks your location each time the app returns to the foreground. It fetches new weather if there’s no usable cache, you’ve moved at least 5 km from the last successful weather lookup, or the weather is at least 15 minutes old. Otherwise, you’ll see the most recent weather and its update time. You can refresh manually at any time.</p>
+      <h3>Contact support</h3></p>
       <p>For help, email <a href="mailto:shijiuhan19@gmail.com?subject=Qingjian%20Weather%20Support">shijiuhan19@gmail.com</a> with your device, iOS and app versions, and steps to reproduce the issue. Please avoid sending precise addresses or unrelated private information.</p>
     </section>
 
